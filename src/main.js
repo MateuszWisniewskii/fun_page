@@ -20,9 +20,9 @@ const torus = new THREE.Mesh(geometry, material);
 
 scene.add(torus);
 
-const pointLight = new THREE.PointLight(0xffffff);
-pointLight.position.set(10,10,10);
-const ambientLight = new THREE.AmbientLight(0xffffff);
+const pointLight = new THREE.PointLight(0xffffff, 500);
+pointLight.position.set(-20,5,5);
+const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
 
 scene.add(pointLight, ambientLight);
 
